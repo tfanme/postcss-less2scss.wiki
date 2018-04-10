@@ -559,5 +559,5 @@ SCSS 示例：
 1. LESS 支持 lazy evaluation，但是  SCSS 不支持，所以在 LESS 中可以先使用再定义，但是在 SCSS 中一定要先定义再使用。
 2. SCSS 是不支持 Mixin 重载的, 也就是说 LESS 可以有同名但是参数个数不同的几个 Mixins, SCSS 同样名字的 Mixin 只能有一个.
 
---Ending--。
+--End--。
 
